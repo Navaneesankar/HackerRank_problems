@@ -14,7 +14,7 @@ Perfect Square
 Sample Input 1
 145
 
-Sample Output 2
+Sample Output 1
 Not
 */
 import java.io.*;
